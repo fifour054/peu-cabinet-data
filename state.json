@@ -3870,7 +3870,76 @@
    "overheadRate": 0,
    "licensesSold": 71,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772428",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23.08,
+      46.15,
+      38.46,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772421",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7.45,
+      0,
+      39.55,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23.07,
+      6.84,
+      20.51,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1.83,
+      0,
+      14.67,
+      11,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 6860
   },
   {
@@ -3888,7 +3957,59 @@
    "overheadRate": 0,
    "licensesSold": 53,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772428",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      27.69,
+      0,
+      0,
+      0,
+      30.77,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      39.33,
+      21.36,
+      34.2,
+      11.96,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.67,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 4103
   },
   {
@@ -3906,7 +4027,76 @@
    "overheadRate": 0,
    "licensesSold": 71,
    "marginTarget": 60,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772426",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      99.76,
+      99.76,
+      99.76,
+      99.76,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772416",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      124.55,
+      0,
+      100,
+      100,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      37.6,
+      19.65,
+      45.29,
+      11.96,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.67,
+      3.67,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 4716
   },
   {
@@ -3924,7 +4114,42 @@
    "overheadRate": 0,
    "licensesSold": 77,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772428",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      56.92,
+      38.46,
+      73.08,
+      46.15,
+      23.08,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.67,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 5094
   },
   {
@@ -3942,7 +4167,25 @@
    "overheadRate": 0,
    "licensesSold": 57,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      45.83,
+      0,
+      7.33,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 6963
   },
   {
@@ -3960,7 +4203,76 @@
    "overheadRate": 0,
    "licensesSold": 75,
    "marginTarget": 60,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772421",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13.95,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      52.15,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      485.1,
+      413.42,
+      162.25,
+      124.97,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772414",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      115.2,
+      115.2,
+      115.2,
+      115.2
+     ]
+    }
+   ],
    "contractValue": 6979
   },
   {
@@ -3996,7 +4308,42 @@
    "overheadRate": 0,
    "licensesSold": 52,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772413",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      115.2,
+      115.2,
+      115.2,
+      115.2,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      29.33,
+      132,
+      151.25,
+      119.17,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 6822
   },
   {
@@ -4014,7 +4361,42 @@
    "overheadRate": 0,
    "licensesSold": 53,
    "marginTarget": 60,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772421",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      80,
+      46.5,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      17.09,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 8230
   },
   {
@@ -4032,7 +4414,42 @@
    "overheadRate": 0,
    "licensesSold": 42,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772426",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      99.76,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772417",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      110.91,
+      100,
+      100,
+      100,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 5440
   },
   {
@@ -4050,7 +4467,25 @@
    "overheadRate": 0,
    "licensesSold": 45,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      22,
+      3.67,
+      0,
+      4.58,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 7103
   },
   {
@@ -4068,7 +4503,59 @@
    "overheadRate": 0,
    "licensesSold": 70,
    "marginTarget": 60,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477241",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      99.95,
+      99.95,
+      99.95,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772418",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      180,
+      180,
+      180,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.67,
+      0,
+      106.33,
+      38.5,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 4636
   },
   {
@@ -4086,7 +4573,25 @@
    "overheadRate": 0,
    "licensesSold": 71,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7.33,
+      0,
+      11,
+      3.67,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 7844
   },
   {
@@ -4140,7 +4645,42 @@
    "overheadRate": 0,
    "licensesSold": 71,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772421",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      27.25,
+      100,
+      0
+     ]
+    },
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      51.33,
+      78.83,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 4182
   },
   {
@@ -4158,7 +4698,25 @@
    "overheadRate": 0,
    "licensesSold": 46,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20.51,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 6327
   },
   {
@@ -4212,7 +4770,25 @@
    "overheadRate": 0,
    "licensesSold": 66,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772421",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      72.75,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 7615
   },
   {
@@ -4284,7 +4860,25 @@
    "overheadRate": 0,
    "licensesSold": 56,
    "marginTarget": 60,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.67,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 8058
   },
   {
@@ -4338,7 +4932,25 @@
    "overheadRate": 0,
    "licensesSold": 49,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772421",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 0
   },
   {
@@ -4356,7 +4968,25 @@
    "overheadRate": 0,
    "licensesSold": 48,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.67,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 5105
   },
   {
@@ -4428,7 +5058,25 @@
    "overheadRate": 0,
    "licensesSold": 68,
    "marginTarget": 60,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      22,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 7682
   },
   {
@@ -4446,7 +5094,25 @@
    "overheadRate": 0,
    "licensesSold": 40,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7.33,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 4035
   },
   {
@@ -4464,7 +5130,25 @@
    "overheadRate": 0,
    "licensesSold": 43,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12.83,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 0
   },
   {
@@ -4482,7 +5166,25 @@
    "overheadRate": 0,
    "licensesSold": 44,
    "marginTarget": 60,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.67,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 8730
   },
   {
@@ -4500,7 +5202,42 @@
    "overheadRate": 0,
    "licensesSold": 45,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14.67,
+      3.67,
+      11,
+      11,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14.55,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 4060
   },
   {
@@ -4518,7 +5255,25 @@
    "overheadRate": 0,
    "licensesSold": 61,
    "marginTarget": 57.5,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      18.33,
+      3.67,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 6470
   },
   {
@@ -4554,7 +5309,42 @@
    "overheadRate": 0,
    "licensesSold": 40,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      143,
+      0,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772425",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23.93,
+      0
+     ]
+    }
+   ],
    "contractValue": 3346
   },
   {
@@ -4572,7 +5362,25 @@
    "overheadRate": 0,
    "licensesSold": 0,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772428",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      49.23,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 0
   },
   {
@@ -4590,7 +5398,42 @@
    "overheadRate": 0,
    "licensesSold": 0,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e179673574772428",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15.38,
+      12.31,
+      3.85,
+      7.69,
+      7.69,
+      0
+     ]
+    },
+    {
+     "employeeId": "e179673574772421",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      89,
+      20,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 0
   },
   {
@@ -4644,7 +5487,25 @@
    "overheadRate": 0,
    "licensesSold": 0,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      40.33,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 0
   },
   {
@@ -4662,7 +5523,25 @@
    "overheadRate": 0,
    "licensesSold": 0,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13.75,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 0
   },
   {
@@ -4679,7 +5558,25 @@
    "overheadRate": 0,
    "licensesSold": 0,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      51.33,
+      0,
+      0
+     ]
+    }
+   ],
    "id": "pr1794922622441",
    "contractValue": 0
   },
@@ -4698,7 +5595,25 @@
    "overheadRate": 0,
    "licensesSold": 0,
    "marginTarget": 55,
-   "alloc": [],
+   "alloc": [
+    {
+     "employeeId": "e17967357477240",
+     "months": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14.67,
+      0,
+      0
+     ]
+    }
+   ],
    "contractValue": 0
   },
   {
@@ -8552,7 +9467,7 @@
  ],
  "selectedCfo": "all",
  "period": "2026-forecast",
- "savedAt": "2026-12-08T13:41:08.855Z",
+ "savedAt": "2026-12-08T14:41:16.050Z",
  "debtors": [],
  "prodUnits": [],
  "costSheets": [],
